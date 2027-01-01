@@ -7,6 +7,9 @@ One PR per issue. Fill in EVERY section; CI fails on empty sections or a missing
 Write for a developer reading this months from now who never saw the issue thread.
 -->
 
+## Goal
+<!-- The problem, the outcome we want, and how we'll know it's done. Only the issue line goes above this. -->
+
 ## Summary
 <!-- What this PR does, in 1–3 sentences. -->
 
